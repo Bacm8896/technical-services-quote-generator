@@ -1,5 +1,5 @@
 # Technical Services Quote Generator
-#### Video Demo: <URL_DE_TU_VIDEO_EN_YOUTUBE>
+#### Video Demo: https://www.youtube.com/watch?v=IC2cYGiLmck
 #### Description:
 
 The Technical Services Quote Generator is a command-line application developed in Python that automates the creation of itemized commercial quotations and exports them as formatted A4 PDF documents. Designed specifically for technical service providers, electronic security installers, and maintenance specialists, this software eliminates manual spreadsheet calculations and repetitive document formatting. By reading a structured product and service catalog from disk, validating interactive user selections, applying configurable discounts and local taxes, and rendering a clean client proposal, the tool streamlines the entire quoting workflow from the terminal.
