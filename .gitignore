@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated quotes (temporary PDFs)
+*.pdf
+
+# Local-only files
+*.crdownload
+*.mp4
+build_demo.py
